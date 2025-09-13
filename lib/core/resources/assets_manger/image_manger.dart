@@ -1,0 +1,34 @@
+class ImageManger {
+  static const String base = 'assets/images';
+  static const String bearish = '$base/bearish.png';
+  static const String eveningAzkar = '$base/evening_azkar.png';
+  static const String glow = '$base/glow.png';
+  static const String hadisCardBackground = '$base/hadis_card_background.png';
+  static const String islamiImage1 = '$base/islami_1.jpg';
+  static const String islamiImage2 = '$base/islami_2.jpg';
+  static const String islamiImage3 = '$base/islami_3.jpg';
+  static const String islamiImage4 = '$base/islami_4.jpg';
+  static const String islamiImage5 = '$base/islami_5.jpg';
+  static const String kabba = '$base/kabba.png';
+  static const String morningAzkar = '$base/morning_azkar.png';
+  static const String mosque = '$base/mosque.png';
+  static const String mosques01 = '$base/mosques_01.png';
+  static const String quranSura = '$base/quran_sura.png';
+  static const String radio = '$base/radio.png';
+  static const String reading = '$base/reading.png';
+  static const String shapeLeft = '$base/shape_left.png';
+  static const String shapeRight = '$base/shape_right.png';
+  static const String splashBackground = '$base/splash_background.png';
+  static const String welcome = '$base/welcome.png';
+  static const String upperImage = '$base/upper_image.png';
+  static const String secondImageOnBoarding = '$base/second_on_boarding.png';
+  static const String surNumber = '$base/sur_number.png';
+  static const String imgLeft='$base/img_left_corner.png';
+  static const String imgRight='$base/img_right_corner.png';
+  static const String bead='$base/bead.png';
+  static const String headOfSebha='$base/head_of_sebha.png';
+  static const String prayerAzkar='$base/prayer_azkar.png';
+  static const String morningAzkarAfterSleep='$base/morning_azkar_after_sleep.png';
+  static const String quranicDua='$base/quranic_dua.png';
+  static const String prophetsDua='$base/prophets_dua.png';
+}

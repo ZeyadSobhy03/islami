@@ -1,0 +1,14 @@
+flutter_native_splash:
+
+  color: "#202020"
+
+
+  image: assets/images/splash-removebg-preview.png
+
+  android_12:
+
+    image: assets/images/splash-removebg-preview.png
+
+
+    color: "#202020"
+

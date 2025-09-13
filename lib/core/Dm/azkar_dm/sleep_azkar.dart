@@ -1,0 +1,90 @@
+class SleepAzkarDm {
+   int count;
+  final String category;
+  final String description;
+  final String reference;
+  final String content;
+
+  SleepAzkarDm({
+    required this.count,
+    required this.category,
+    required this.description,
+    required this.reference,
+    required this.content,
+  });
+}
+
+class SleepAzkarData {
+  static final List<SleepAzkarDm> sleepAzkarList = [
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "بِاسْمِكَ رَبِّـي وَضَعْـتُ جَنْـبي ، وَبِكَ أَرْفَعُـه، فَإِن أَمْسَـكْتَ نَفْسـي فارْحَـمْها ، وَإِنْ أَرْسَلْتَـها فاحْفَظْـها بِمـا تَحْفَـظُ بِه عِبـادَكَ الصّـالِحـين.",
+    ),
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "اللّهُـمَّ إِنَّـكَ خَلَـقْتَ نَفْسـي وَأَنْـتَ تَوَفّـاهـا لَكَ ممَـاتـها وَمَحْـياها ، إِنْ أَحْيَيْـتَها فاحْفَظْـها ، وَإِنْ أَمَتَّـها فَاغْفِـرْ لَـها . اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ العـافِـيَة.",
+    ),
+    SleepAzkarDm(
+      count: 3,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "اللّهُـمَّ قِنـي عَذابَـكَ يَـوْمَ تَبْـعَثُ عِبـادَك.",
+    ),
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "بِاسْـمِكَ اللّهُـمَّ أَمـوتُ وَأَحْـيا.",
+    ),
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "الـحَمْدُ للهِ الَّذي أَطْـعَمَنا وَسَقـانا، وَكَفـانا، وَآوانا، فَكَـمْ مِمَّـنْ لا كـافِيَ لَـهُ وَلا مُـؤْوي.",
+    ),
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "اللّهُـمَّ عالِـمَ الغَـيبِ وَالشّـهادةِ فاطِـرَ السّماواتِ وَالأرْضِ رَبَّ كُـلِّ شَـيءٍ وَمَليـكَه، أَشْهـدُ أَنْ لا إِلـهَ إِلاّ أَنْت، أَعـوذُ بِكَ مِن شَـرِّ نَفْسـي، وَمِن شَـرِّ الشَّيْـطانِ وَشِـرْكِه، وَأَنْ أَقْتَـرِفَ عَلـى نَفْسـي سوءاً أَوْ أَجُـرَّهُ إِلـى مُسْـلِم .",
+    ),
+    SleepAzkarDm(
+      count: 1,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "اللّهُـمَّ أَسْـلَمْتُ نَفْـسي إِلَـيْكَ، وَفَوَّضْـتُ أَمْـري إِلَـيْكَ، وَوَجَّـهْتُ وَجْـهي إِلَـيْكَ، وَأَلْـجَـاْتُ ظَهـري إِلَـيْكَ، رَغْبَـةً وَرَهْـبَةً إِلَـيْكَ، لا مَلْجَـأَ وَلا مَنْـجـا مِنْـكَ إِلاّ إِلَـيْكَ، آمَنْـتُ بِكِتـابِكَ الّـذي أَنْزَلْـتَ وَبِنَبِـيِّـكَ الّـذي أَرْسَلْـت.",
+    ),
+    SleepAzkarDm(
+      count: 33,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "سُبْحَانَ اللَّهِ.",
+    ),
+    SleepAzkarDm(
+      count: 33,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "الْحَمْدُ لِلَّهِ.",
+    ),
+    SleepAzkarDm(
+      count: 34,
+      category: "أذكار النوم",
+      description: "",
+      reference: "",
+      content: "اللَّهُ أَكْبَرُ.",
+    ),
+  ];
+}
