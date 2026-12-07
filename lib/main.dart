@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:islami/core/di/di.dart';
 import 'package:islami/core/noti.dart';
@@ -10,14 +10,13 @@ import 'package:islami/presentation/main_layout/tabs/radio/presentation/view_mod
 import 'package:islami/presentation/main_layout/tabs/time/presentation/view_model/prey_time_view_model.dart';
 import 'package:islami/presentation/onBoarding/local/local.dart';
 import 'core/time_zone.dart';
-import 'package:flutter/services.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await SystemChrome.setPreferredOrientations([
-    DeviceOrientation.portraitUp,
-    DeviceOrientation.portraitDown,
-  ]);
+  // await SystemChrome.setPreferredOrientations([
+  //   DeviceOrientation.portraitUp,
+  //   DeviceOrientation.portraitDown,
+  // ]);
   configureDependencies();
   await setupTimeZone();
   await NotificationServices().initialNotification();

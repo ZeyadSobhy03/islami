@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:islami/core/resources/assets_manger/image_manger.dart';
 import 'package:islami/core/resources/color_manger/color_manger.dart';
@@ -99,7 +99,6 @@ class _OnBoardingPageState extends State<OnBoardingPage> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    // زر السابق
                     _currentPage == 0
                         ? SizedBox(width: 30.w)
                         : TextButton(
@@ -114,7 +113,6 @@ class _OnBoardingPageState extends State<OnBoardingPage> {
                       ),
                     ),
 
-                    // المؤشرات (Dots)
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: List.generate(
@@ -134,7 +132,6 @@ class _OnBoardingPageState extends State<OnBoardingPage> {
                       ),
                     ),
 
-                    // زر التالي / إنهاء
                     TextButton(
                       onPressed: next,
                       child: Text(

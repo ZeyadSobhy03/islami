@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:islami/core/Dm/surh_detail_arguments.dart';
@@ -6,6 +6,7 @@ import 'package:islami/core/constant/constant.dart';
 import 'package:islami/core/resources/assets_manger/image_manger.dart';
 import 'package:islami/core/resources/color_manger/color_manger.dart';
 import 'package:islami/core/routes/route_manger.dart';
+import 'package:islami/datebase/sqldb.dart';
 import 'package:islami/presentation/main_layout/tabs/quran/most_recent_card.dart';
 import 'package:islami/presentation/main_layout/tabs/quran/sura_item.dart';
 import '../../../../core/resources/widgets/custom_text_formed_field.dart';
@@ -21,12 +22,14 @@ class Quran extends StatefulWidget {
 class _QuranState extends State<Quran> with AutomaticKeepAliveClientMixin {
   List<SuraDM> filterSuras = [];
   List<SuraDM> mostRecent = [];
+  SqlDb sqlDb = SqlDb();
 
   @override
   void initState() {
     super.initState();
     filterSuras = ConstantManager.suras;
     mostRecent = context.read<MostRecentCubit>().mostRecent;
+    _importSurasListTOSQLite();
   }
 
   void _filterSuras(String query) {
@@ -34,12 +37,17 @@ class _QuranState extends State<Quran> with AutomaticKeepAliveClientMixin {
     final input = query.toLowerCase();
 
     setState(() {
-      filterSuras = suras.where((sura) {
-        final nameAr = sura.suraNameAr.toLowerCase();
-        final nameEn = sura.suraNameEn.toLowerCase();
-        return nameAr.contains(input) || nameEn.contains(input);
-      }).toList();
+      filterSuras =
+          suras.where((sura) {
+            final nameAr = sura.suraNameAr.toLowerCase();
+            final nameEn = sura.suraNameEn.toLowerCase();
+            return nameAr.contains(input) || nameEn.contains(input);
+          }).toList();
     });
+  }
+
+  _importSurasListTOSQLite() async {
+    await sqlDb.insertInitialSuras(filterSuras);
   }
 
   @override
@@ -68,7 +76,8 @@ class _QuranState extends State<Quran> with AutomaticKeepAliveClientMixin {
               ),
               const Spacer(),
               TextButton(
-                onPressed: () => context.read<MostRecentCubit>().clearMostRecent(),
+                onPressed:
+                    () => context.read<MostRecentCubit>().clearMostRecent(),
                 child: Text(
                   'مسح الكل',
                   style: TextStyle(
@@ -123,9 +132,8 @@ class _QuranState extends State<Quran> with AutomaticKeepAliveClientMixin {
 
           SizedBox(height: 16.h),
 
-
           Text(
-           'قائمة السور',
+            'قائمة السور',
             style: TextStyle(
               fontSize: 16.sp,
               color: ColorManger.whiteFE,
@@ -138,13 +146,14 @@ class _QuranState extends State<Quran> with AutomaticKeepAliveClientMixin {
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
             itemCount: filterSuras.length,
-            separatorBuilder: (_, __) => Divider(
-              height: 1.h,
-              color: ColorManger.whiteFE,
-              thickness: 1.0,
-              indent: 16,
-              endIndent: 10,
-            ),
+            separatorBuilder:
+                (_, __) => Divider(
+                  height: 1.h,
+                  color: ColorManger.whiteFE,
+                  thickness: 1.0,
+                  indent: 16,
+                  endIndent: 10,
+                ),
             itemBuilder: (context, index) {
               final sura = filterSuras[index];
               return SuraItem(
