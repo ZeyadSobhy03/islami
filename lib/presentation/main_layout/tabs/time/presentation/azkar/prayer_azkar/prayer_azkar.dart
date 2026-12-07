@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../../../core/Dm/azkar_dm/prayer_azkar.dart';
 import '../../../../../../../core/resources/color_manger/color_manger.dart';

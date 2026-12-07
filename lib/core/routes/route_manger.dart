@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:islami/presentation/main_layout/tabs/radio/radio.dart';
 import 'package:islami/presentation/main_layout/tabs/radio/widgets/reciters_tab.dart';
 import 'package:islami/presentation/main_layout/tabs/time/presentation/azkar/evening_azkar/evening_azkar.dart';

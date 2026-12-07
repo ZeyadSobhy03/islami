@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:islami/core/resources/assets_manger/image_manger.dart';
 import 'package:islami/core/resources/color_manger/color_manger.dart';

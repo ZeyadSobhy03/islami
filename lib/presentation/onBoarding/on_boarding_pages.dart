@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:islami/core/routes/route_manger.dart';
 import 'package:islami/presentation/onBoarding/local/local.dart';
 import 'package:islami/presentation/onBoarding/on_boarding_model.dart';
